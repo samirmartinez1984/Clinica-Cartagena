@@ -1,0 +1,2 @@
+ALTER TABLE historia_clinica
+MODIFY COLUMN cita_id BIGINT NOT NULL;

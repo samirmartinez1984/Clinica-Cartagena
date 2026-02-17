@@ -1,0 +1,2 @@
+ALTER TABLE medico
+ADD COLUMN tipo_documento VARCHAR(20) NOT NULL;
